@@ -1,38 +1,39 @@
-# 📝 My Notes App
+# My Notes App
 
-A simple full-stack Notes App built with **React + Vite + TailwindCSS** on the frontend.
+A simple notes application built with modern web technologies.
 
-## 🚀 Getting Started
+## Getting Started
 
-### Frontend
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
 ```bash
-cd frontend
 npm install
-npm run dev
 ```
 
-> App runs on http://localhost:3000
+### Running the App
 
-## 🗂 Project Structure
-```
-my-notes-app/
-├── frontend/
-│   ├── index.html
-│   ├── src/
-│   │   ├── main.jsx
-│   │   ├── App.jsx
-│   │   ├── index.css
-│   │   └── components/
-│   │       ├── NoteForm.jsx
-│   │       ├── NoteList.jsx
-│   │       └── NoteCard.jsx
-│   ├── vite.config.js
-│   ├── tailwind.config.js
-│   └── package.json
-└── README.md
+```bash
+npm start
 ```
 
-## 🛠 Tech Stack
-- React 18
-- Vite
-- TailwindCSS
+The app will start on `http://localhost:3000`
+
+### Building
+
+```bash
+npm run build
+```
+
+## Features
+
+- Simple and intuitive UI
+- Create and manage notes
+- Fast and responsive design
+
+## License
+
+MIT
